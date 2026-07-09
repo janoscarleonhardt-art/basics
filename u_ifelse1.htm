@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Tanken Berechnung</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            max-width: 320px;
+            margin: 40px auto;
+            padding: 20px;
+            color: #333;
+        }
+        h2 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        label {
+            font-size: 0.9rem;
+            color: #666;
+            display: block;
+            margin-bottom: 5px;
+        }
+        input[type="number"], select {
+            width: 100%;
+            padding: 8px 0;
+            border: none;
+            border-bottom: 1px solid #ccc;
+            font-size: 1rem;
+            outline: none;
+            background: transparent;
+            box-sizing: border-box;
+        }
+        input[type="number"]:focus, select:focus {
+            border-bottom-color: #000;
+        }
+        input[type="submit"] {
+            background: #000;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        input[type="submit"]:hover {
+            background: #333;
+        }
+        .hint {
+            font-size: 0.75rem;
+            color: #999;
+            margin-top: 4px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Tankpreis-Rechner</h2>
+    
+    <form action="switch_case.php" method="post">
+        <p>
+            <label for="liter">Getankte Liter:</label>
+            <input type="number" id="liter" name="liter" step="0.01" value="35" required>
+        </p>
+        
+        <p>
+            <label for="sorte">Kraftstoffart:</label>
+            <select id="sorte" name="sorte" required>
+                <option value="" disabled selected>Bitte wählen...</option>
+                <option value="N">Normal (N)</option>
+                <option value="S">Super (S)</option>
+                <option value="D">Diesel (D)</option>
+            </select>
+        </p>
+        
+        <p>
+            <label>&nbsp;</label>
+            <input type="submit" value="Berechnen">
+        </p>
+    </form>
+
+</body>
+</html>
